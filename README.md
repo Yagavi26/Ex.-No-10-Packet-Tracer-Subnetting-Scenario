@@ -112,6 +112,13 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
+<img width="1919" height="1138" alt="image" src="https://github.com/user-attachments/assets/b4c55df2-b918-4d30-ae45-086155bbcd8c" />
+<img width="1916" height="1137" alt="image" src="https://github.com/user-attachments/assets/ce4eddf3-92e4-4c2c-96d1-79aa2a6e74d4" />
+<img width="1919" height="1137" alt="image" src="https://github.com/user-attachments/assets/d96232ad-2213-43c8-8ef5-9a7642de6b2e" />
+<img width="1918" height="1133" alt="image" src="https://github.com/user-attachments/assets/7fe2ffdd-6a08-496e-9d72-d4200f539f33" />
+
+
+
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC<br>
 ________________________________________<br>
